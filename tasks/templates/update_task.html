@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Update Task</title>
+</head>
+<body>
+  <h3>Update Task</h3>
+  <form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button>Update</button>
+  </form>
+</body>
+</html>
